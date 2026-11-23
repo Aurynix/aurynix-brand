@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- Minimal non-Tailwind usage: plain CSS variables from @aurynix/brand. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="../favicon/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/aurynix.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <style>
+    .btn { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: var(--aury-radius-btn); padding: .7rem 1.1rem; font: 600 15px var(--font-sans-stack); box-shadow: 0 10px 24px var(--accent-glow); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--aury-radius-card); box-shadow: var(--elev-card); padding: 24px; max-width: 420px; }
+  </style>
+</head>
+<body style="padding:48px">
+  <img src="../logo/lockup.svg" alt="Aurynix" height="40" />
+  <div class="card" style="margin-top:32px">
+    <h2 style="margin-top:0">Hello from Aurynix</h2>
+    <p style="color:var(--muted)">Tokens, fonts and logo from one package.</p>
+    <button class="btn" onclick="const d=document.documentElement; d.dataset.theme = d.dataset.theme === 'dark' ? 'light' : 'dark'">Toggle dark</button>
+  </div>
+</body>
+</html>

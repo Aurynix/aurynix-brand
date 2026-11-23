@@ -1,0 +1,59 @@
+{
+  "name": "Aurynix",
+  "tagline": "Production AI systems",
+  "taglineAr": "أنظمة ذكاء اصطناعي تعمل في بيئة الإنتاج",
+  "headline": "AI systems that ship.",
+  "headlineAccent": "Not demos.",
+  "headlineAr": "ذكاء اصطناعي يعمل فعلًا.",
+  "headlineAccentAr": "لا عروض تجريبية.",
+  "description": "Aurynix builds production AI products for sales and business teams: Pulse for lead qualification, Nexus as an AI business assistant, and Apex for ML lead scoring.",
+  "descriptionAr": "تبني Aurynix منتجات ذكاء اصطناعي تعمل في بيئة الإنتاج لفرق المبيعات والأعمال: Pulse لتأهيل العملاء المحتملين، وNexus مساعدًا ذكيًا للأعمال، وApex لتقييم العملاء المحتملين بالتعلم الآلي.",
+  "url": "https://aurynix.dev",
+  "email": "hello@aurynix.dev",
+  "github": "https://github.com/Aurynix",
+  "naming": {
+    "company": "Aurynix",
+    "productPattern": "Aurynix <Product>",
+    "repoPattern": "aurynix-<product>",
+    "subdomainPattern": "<product>.aurynix.dev",
+    "packageScope": "@aurynix",
+    "rules": [
+      "Always written \"Aurynix\" — capital A, never AURYNIX, AuryNix or aurynix in prose.",
+      "Lowercase \"aurynix\" only in code, URLs, repo names and package names.",
+      "Product names are one short word: Pulse, Nexus, Apex. Full name on first mention (\"Aurynix Nexus\"), short name after (\"Nexus\").",
+      "Never translate or transliterate product names in Arabic copy; keep them in Latin script."
+    ]
+  },
+  "products": [
+    {
+      "slug": "pulse",
+      "name": "Aurynix Pulse",
+      "shortName": "Pulse",
+      "tagline": "AI lead qualification",
+      "taglineAr": "تأهيل العملاء المحتملين بالذكاء الاصطناعي",
+      "url": "https://pulse.aurynix.dev",
+      "repo": "Aurynix/aurynix-pulse",
+      "status": "live"
+    },
+    {
+      "slug": "nexus",
+      "name": "Aurynix Nexus",
+      "shortName": "Nexus",
+      "tagline": "AI business assistant",
+      "taglineAr": "مساعد أعمال بالذكاء الاصطناعي",
+      "url": "https://nexus.aurynix.dev",
+      "repo": "Aurynix/aurynix-nexus",
+      "status": "live"
+    },
+    {
+      "slug": "apex",
+      "name": "Aurynix Apex",
+      "shortName": "Apex",
+      "tagline": "ML lead scoring",
+      "taglineAr": "تقييم العملاء المحتملين بالتعلم الآلي",
+      "url": "https://aurynix-apex-demo.onrender.com",
+      "repo": "Aurynix/aurynix-apex",
+      "status": "live"
+    }
+  ]
+}
