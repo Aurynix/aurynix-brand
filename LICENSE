@@ -1,0 +1,49 @@
+Aurynix brand kit — licence
+
+This repository contains two kinds of material under different terms.
+
+────────────────────────────────────────────────────────────────────────
+1. Code — MIT License
+────────────────────────────────────────────────────────────────────────
+
+Covers the source code and data files: everything in css/, dist/, scripts/,
+tokens/ and examples/, plus brand.json, package.json and package-lock.json.
+
+Copyright (c) 2026 Aurynix
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────
+2. Brand assets — All rights reserved
+────────────────────────────────────────────────────────────────────────
+
+Covers the Aurynix name, the Aurynix and أورينكس logos, the monogram, the
+wordmark and display logo, the app icon, and every brand image: everything in
+logo/, png/, favicon/ and social/, and any rendering of them.
+
+Copyright (c) 2026 Aurynix. All rights reserved.
+
+These brand assets are NOT licensed under the MIT License above, and no
+licence to use them is granted. They may be used only by Aurynix and in
+Aurynix projects. You may not use, copy, modify or distribute them, or use the
+Aurynix name or logos, in any way that suggests a connection with or
+endorsement by Aurynix, without prior written permission from Aurynix.
+
+The MIT licence for the code does not grant any right to the Aurynix name or
+logos, even where the code refers to or renders them.
