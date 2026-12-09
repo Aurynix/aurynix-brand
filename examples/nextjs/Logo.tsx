@@ -1,32 +1,32 @@
-// components/Logo.tsx — the Aurynix logo exactly as the aurynix.dev header draws it:
-// the mark, then "Aurynix" in Inter ExtraBold, tracking-tight, text-ink (follows light/dark).
-type Props = { size?: number; withWordmark?: boolean; className?: string };
+// components/Logo.tsx — the Aurynix logo the way the aurynix.dev header and footer draw it.
+// Copy the four small lockups from logo/ into public/brand/ first.
+//
+// Small-size files (heavier stitches) are for 24–60 px; above that use the regular
+// lockup-light/-dark files. Both colour versions are in the page and CSS shows the one
+// matching <html data-theme>, so the right logo is there on first paint.
+import Image from "next/image";
 
-const A = "M16 7 L26 25 H6 Z M16 13.6 L18.4 19.4 H13.6 Z M12.4 22.9 H19.6 L21.2 25 H10.8 Z";
+const files = {
+  en: { light: "lockup-small-light", dark: "lockup-small-dark", w: 512.818, h: 150 },
+  ar: { light: "lockup-ar-small-light", dark: "lockup-ar-small-dark", w: 469.56, h: 150 },
+} as const;
 
-export function AurynixMark({ size = 34, className }: { size?: number; className?: string }) {
+type Props = {
+  /** "ar" shows the Arabic lockup (أورينكس). */
+  variant?: keyof typeof files;
+  /** Rendered height in px (24–60 for these files); width follows the logo's proportions. */
+  height?: number;
+  priority?: boolean;
+  className?: string;
+};
+
+export function Logo({ variant = "en", height = 42, priority, className = "" }: Props) {
+  const f = files[variant];
+  const width = Math.round((f.w / f.h) * height);
   return (
-    <svg viewBox="0 0 32 32" width={size} height={size} className={className} aria-hidden="true">
-      <defs>
-        <linearGradient id="aurynix-mark" x1="0" y1="0" x2="0.5" y2="1">
-          <stop offset="0" stopColor="#8f80ff" />
-          <stop offset="1" stopColor="#5f4fd6" />
-        </linearGradient>
-      </defs>
-      <rect width="32" height="32" rx="8" fill="url(#aurynix-mark)" />
-      <path fill="#fff" fillRule="evenodd" d={A} />
-    </svg>
-  );
-}
-
-export function Logo({ size = 34, withWordmark = true, className }: Props) {
-  return (
-    <span
-      className={`inline-flex items-center gap-2.5 font-extrabold tracking-tight text-ink ${className ?? ""}`}
-      style={{ fontSize: size * 0.59 }}
-    >
-      <AurynixMark size={size} />
-      {withWordmark ? "Aurynix" : <span className="sr-only">Aurynix</span>}
+    <span className={`inline-flex shrink-0 ${className}`}>
+      <Image src={`/brand/${f.light}.svg`} alt="Aurynix" width={width} height={height} priority={priority} className="dark:hidden" />
+      <Image src={`/brand/${f.dark}.svg`} alt="Aurynix" width={width} height={height} priority={priority} className="hidden dark:block" />
     </span>
   );
 }

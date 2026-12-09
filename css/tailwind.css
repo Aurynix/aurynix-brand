@@ -6,111 +6,105 @@
 /* globals.css:
  *   @import "tailwindcss";
  *   @import "@aurynix/brand/tailwind.css";
- * Classes: bg-bg, bg-surface, bg-surface-2, border-line, text-ink, text-muted, text-subtle,
- * bg-accent, text-accent-text, bg-accent-soft, bg-live-soft, rounded-btn/tile/card/frame,
- * shadow-card, shadow-frame, shadow-glow, max-w-page, bg-violet-600, …
+ * Classes: bg-bg, bg-sunk, bg-surface, bg-sand, text-ink, text-body, text-muted, text-faint,
+ * border-line, text-accent, bg-accent-soft, bg-fill, text-on-fill, text-live, bg-live-bg,
+ * font-display, text-display, text-h2, rounded-card, max-w-page, label-mono, …
  */
 @import "./aurynix.css";
 @import "./base.css";
 
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *, .dark, .dark *));
 
-@utility bg-brand-mark { background-image: var(--brand-mark); }
-@utility tracking-brand { letter-spacing: var(--tracking-brand); }
-@utility tracking-display { letter-spacing: var(--tracking-display); }
+/* Mono uppercase label: section eyebrows, captions, figures' product names. */
+@utility label-mono {
+  font-family: var(--aury-font-mono);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 
 @theme inline {
-  /* Semantic colors */
+  /* Semantic colours */
   --color-bg: var(--bg);
+  --color-sunk: var(--bg-sunk);
   --color-surface: var(--surface);
-  --color-surface-2: var(--surface-2);
-  --color-line: var(--border);
-  --color-line-strong: var(--border-strong);
-  --color-ink: var(--ink);
-  --color-ink-2: var(--ink-2);
-  --color-muted: var(--muted);
-  --color-subtle: var(--subtle);
+  --color-sand: var(--sand);
+  --color-ink: var(--text);
+  --color-body: var(--text-body);
+  --color-muted: var(--text-muted);
+  --color-faint: var(--text-faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
   --color-accent: var(--accent);
-  --color-accent-hover: var(--accent-hover);
-  --color-accent-ink: var(--accent-ink);
-  --color-accent-text: var(--accent-text);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent);
   --color-accent-soft: var(--accent-soft);
-  --color-accent-glow: var(--accent-glow);
-  --color-live: var(--live);
-  --color-live-soft: var(--live-soft);
-  --color-live-text: var(--live-text);
-  --color-beta: var(--beta);
-  --color-beta-soft: var(--beta-soft);
-  --color-soon: var(--soon);
-  --color-soon-soft: var(--soon-soft);
-  --color-danger: var(--danger);
-  --color-danger-soft: var(--danger-soft);
-  --color-danger-text: var(--danger-text);
-  --color-inverse-bg: var(--inverse-bg);
-  --color-inverse-surface: var(--inverse-surface);
-  --color-inverse-line: var(--inverse-border);
-  --color-inverse-ink: var(--inverse-ink);
-  --color-inverse-muted: var(--inverse-muted);
-  --color-inverse-accent: var(--inverse-accent);
-  --color-inverse-track: var(--inverse-track);
-  --color-inverse-bar-a: var(--inverse-bar-a);
-  --color-inverse-bar-b: var(--inverse-bar-b);
-  --color-frame-bar: var(--frame-bar);
-  --color-frame-url: var(--frame-url);
-  --color-header: var(--header-bg);
+  --color-olive: var(--olive);
+  --color-live: var(--olive);
+  --color-live-bg: var(--live-bg);
+  --color-fill: var(--fill);
+  --color-fill-hover: var(--fill-hover);
+  --color-on-fill: var(--on-fill);
+  --color-on-fill-muted: var(--on-fill-muted);
 
-  /* Shadows */
-  --shadow-frame: var(--elev-frame);
-  --shadow-card: var(--elev-card);
-  --shadow-glow: 0 10px 24px var(--accent-glow);
-
-  /* Brand palette */
-  --color-violet-50: var(--aury-violet-50);
-  --color-violet-100: var(--aury-violet-100);
-  --color-violet-200: var(--aury-violet-200);
-  --color-violet-300: var(--aury-violet-300);
-  --color-violet-400: var(--aury-violet-400);
-  --color-violet-500: var(--aury-violet-500);
-  --color-violet-600: var(--aury-violet-600);
-  --color-violet-700: var(--aury-violet-700);
-  --color-violet-800: var(--aury-violet-800);
-  --color-violet-900: var(--aury-violet-900);
-  --color-violet-950: var(--aury-violet-950);
-  --color-ink-50: var(--aury-ink-50);
-  --color-ink-100: var(--aury-ink-100);
-  --color-ink-200: var(--aury-ink-200);
+  /* Brand palette (bg-burgundy-700, text-olive-700, …) */
+  --color-burgundy-100: var(--aury-burgundy-100);
+  --color-burgundy-200: var(--aury-burgundy-200);
+  --color-burgundy-300: var(--aury-burgundy-300);
+  --color-burgundy-600: var(--aury-burgundy-600);
+  --color-burgundy-700: var(--aury-burgundy-700);
+  --color-burgundy-900: var(--aury-burgundy-900);
+  --color-cream-50: var(--aury-cream-50);
+  --color-cream-100: var(--aury-cream-100);
+  --color-cream-200: var(--aury-cream-200);
+  --color-cream-300: var(--aury-cream-300);
+  --color-cream-400: var(--aury-cream-400);
   --color-ink-300: var(--aury-ink-300);
   --color-ink-400: var(--aury-ink-400);
   --color-ink-500: var(--aury-ink-500);
   --color-ink-600: var(--aury-ink-600);
-  --color-ink-700: var(--aury-ink-700);
   --color-ink-800: var(--aury-ink-800);
   --color-ink-900: var(--aury-ink-900);
   --color-ink-950: var(--aury-ink-950);
+  --color-olive-100: var(--aury-olive-100);
+  --color-olive-300: var(--aury-olive-300);
+  --color-olive-700: var(--aury-olive-700);
+  --color-olive-900: var(--aury-olive-900);
 
-  /* Fonts — load Inter as --font-inter and Cairo as --font-arabic (see examples/nextjs/layout.tsx) */
-  --font-sans: var(--font-sans-stack);
-  --font-mono: var(--font-mono-stack);
+  /* Fonts. Load them with next/font using the variables in tokens.json (see examples/nextjs/layout.tsx).
+     Each Latin stack ends in its Arabic partner, so mixed text picks the right face per glyph. */
+  --font-display: var(--aury-font-display);
+  --font-sans: var(--aury-font-sans);
+  --font-mono: var(--aury-font-mono);
+  --font-ar-display: var(--aury-font-ar-display);
 
-  /* Radii */
-  --radius-btn: var(--aury-radius-btn);
-  --radius-tile: var(--aury-radius-tile);
+  /* Type scale: text-display, text-display-ar, text-h2, text-h3, text-lead, text-copy, text-label.
+     (Named so they don't clash with the "body" colour.) */
+  --text-display: clamp(2.75rem, 1.55rem + 4.4vw, 4.75rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.035em;
+  --text-display-ar: clamp(2.5rem, 1.6rem + 3.2vw, 4.25rem);
+  --text-display-ar--line-height: 1.3;
+  --text-h2: clamp(2rem, 1.45rem + 2vw, 3rem);
+  --text-h2--line-height: 1.08;
+  --text-h2--letter-spacing: -0.025em;
+  --text-h3: clamp(1.75rem, 1.35rem + 1.5vw, 2.5rem);
+  --text-h3--line-height: 1.1;
+  --text-h3--letter-spacing: -0.02em;
+  --text-lead: 1.1875rem;
+  --text-lead--line-height: 1.6;
+  --text-copy: 1.0625rem;
+  --text-copy--line-height: 1.6;
+  --text-label: 0.75rem;
+  --text-label--line-height: 1.4;
+
+  /* Radii: rounded-field, rounded-card, rounded-panel. Buttons are pills (rounded-full). */
+  --radius-field: var(--aury-radius-field);
   --radius-card: var(--aury-radius-card);
-  --radius-frame: var(--aury-radius-frame);
+  --radius-panel: var(--aury-radius-panel);
 
   /* Layout */
   --container-page: var(--aury-container);
-
-  /* Motion */
-  --animate-aury-fade: auryFade 0.4s ease both;
-  --animate-aury-pulse: auryPulse 3.4s ease-in-out infinite;
-
-  @keyframes auryFade {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: none; }
-  }
-  @keyframes auryPulse {
-    0%, 100% { opacity: 0.45; transform: scale(1); }
-    50% { opacity: 0.8; transform: scale(1.06); }
-  }
 }

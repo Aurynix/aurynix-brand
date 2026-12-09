@@ -1,7 +1,11 @@
 /*
- * Aurynix brand — base styles (from aurynix.dev). Hand-written, not generated.
+ * Aurynix brand — base styles (from aurynix.dev src/app/globals.css). Hand-written, not generated.
  * Imported automatically by tailwind.css and tailwind-shadcn.css; import it yourself
  * after aurynix.css (or shadcn.css) when not using Tailwind.
+ *
+ * Rules of the identity: burgundy (accent) is for text, links and small highlights;
+ * solid burgundy (fill) is for buttons and at most one block per page. Olive marks "live".
+ * No shadows, no gradients.
  */
 
 html {
@@ -17,30 +21,54 @@ html {
 
 body {
   background: var(--bg);
-  color: var(--ink);
-  font-family: var(--font-sans-stack);
+  color: var(--text);
+  font-family: var(--aury-font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+h1,
+h2,
+h3 {
+  font-family: var(--aury-font-display);
+  font-weight: 800;
+}
+
 code, kbd, pre, samp {
-  font-family: var(--font-mono-stack);
+  font-family: var(--aury-font-mono);
 }
 
 ::selection {
   background: var(--accent-soft);
 }
 
-/* Arabic: letter-spacing breaks joined script, and tight leading clips its marks. */
-[dir="rtl"] * {
+/* Arabic: letter-spacing breaks joined script, and tight leading clips its marks.
+   Applies to an Arabic page and to any Arabic text placed on an English page. */
+:lang(ar) *,
+:lang(ar) {
   letter-spacing: 0 !important;
 }
-[dir="rtl"] :is(h1, h2, h3) {
+:lang(ar) :is(h1, h2, h3),
+:lang(ar):is(h1, h2, h3) {
+  font-family: var(--aury-font-ar-display);
   line-height: 1.3;
 }
+:lang(ar) p,
+:lang(ar):is(p) {
+  line-height: 1.8;
+}
+/* Mono labels in Arabic: JetBrains Mono has no Arabic, and its wide space leaves
+   big gaps between the fallback's Arabic words. Use the Arabic body font, a little larger. */
+:lang(ar) .label-mono,
+:lang(ar).label-mono {
+  font-family: var(--font-plex-ar, "IBM Plex Sans Arabic"), var(--font-instrument, "Instrument Sans"), ui-sans-serif, sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
 
+/* Keyboard focus only (never after a mouse click). */
 :focus-visible {
-  outline: 3px solid var(--aury-focus);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
   border-radius: 6px;
 }

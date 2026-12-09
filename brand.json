@@ -1,16 +1,18 @@
 {
   "name": "Aurynix",
-  "tagline": "Production AI systems",
-  "taglineAr": "أنظمة ذكاء اصطناعي تعمل في بيئة الإنتاج",
-  "headline": "AI systems that ship.",
-  "headlineAccent": "Not demos.",
-  "headlineAr": "ذكاء اصطناعي يعمل فعلًا.",
-  "headlineAccentAr": "لا عروض تجريبية.",
-  "description": "Aurynix builds production AI products for sales and business teams: Pulse for lead qualification, Nexus as an AI business assistant, and Apex for ML lead scoring.",
-  "descriptionAr": "تبني Aurynix منتجات ذكاء اصطناعي تعمل في بيئة الإنتاج لفرق المبيعات والأعمال: Pulse لتأهيل العملاء المحتملين، وNexus مساعدًا ذكيًا للأعمال، وApex لتقييم العملاء المحتملين بالتعلم الآلي.",
+  "nameAr": "أورينكس",
+  "tagline": "Built carefully. Shipped for real.",
+  "taglineAr": "نبني بعناية. ونُطلق فعلًا.",
+  "headline": "Built carefully.",
+  "headlineAccent": "Shipped for real.",
+  "headlineAr": "نبني بعناية.",
+  "headlineAccentAr": "ونُطلق فعلًا.",
+  "description": "Aurynix builds software: backends, full-stack apps, AI and machine learning, data, computer vision and technical content. Its own products, Pulse, Nexus and Apex, run live in production.",
+  "descriptionAr": "تبني Aurynix البرمجيات: الأنظمة الخلفية وتطبيقات الويب المتكاملة والذكاء الاصطناعي وتعلّم الآلة والبيانات والرؤية الحاسوبية والمحتوى التقني. ومنتجاتها Pulse وNexus وApex تعمل فعليًا في بيئة الإنتاج.",
   "url": "https://aurynix.dev",
   "email": "hello@aurynix.dev",
   "github": "https://github.com/Aurynix",
+  "youtube": "https://www.youtube.com/@aurynixdev",
   "naming": {
     "company": "Aurynix",
     "productPattern": "Aurynix <Product>",
@@ -18,10 +20,11 @@
     "subdomainPattern": "<product>.aurynix.dev",
     "packageScope": "@aurynix",
     "rules": [
-      "Always written \"Aurynix\" — capital A, never AURYNIX, AuryNix or aurynix in prose.",
+      "Always written \"Aurynix\" in prose: capital A, never AURYNIX, AuryNix or aurynix. (The display logo is set in capitals; that is artwork, not prose.)",
       "Lowercase \"aurynix\" only in code, URLs, repo names and package names.",
+      "In Arabic copy the company stays \"Aurynix\" in Latin script; أورينكس is used only in the Arabic logo.",
       "Product names are one short word: Pulse, Nexus, Apex. Full name on first mention (\"Aurynix Nexus\"), short name after (\"Nexus\").",
-      "Never translate or transliterate product names in Arabic copy; keep them in Latin script."
+      "Never translate or transliterate product names or technical terms (GitHub, API, CI) in Arabic copy; keep them in Latin script."
     ]
   },
   "products": [
@@ -32,6 +35,7 @@
       "tagline": "AI lead qualification",
       "taglineAr": "تأهيل العملاء المحتملين بالذكاء الاصطناعي",
       "url": "https://pulse.aurynix.dev",
+      "docs": "https://pulse-api.aurynix.dev/docs",
       "repo": "Aurynix/aurynix-pulse",
       "status": "live"
     },
@@ -42,7 +46,7 @@
       "tagline": "AI business assistant",
       "taglineAr": "مساعد أعمال بالذكاء الاصطناعي",
       "url": "https://nexus.aurynix.dev",
-      "repo": "Aurynix/aurynix-nexus",
+      "repo": "Aurynix/aurynix-nexus-web",
       "status": "live"
     },
     {
@@ -51,7 +55,8 @@
       "shortName": "Apex",
       "tagline": "ML lead scoring",
       "taglineAr": "تقييم العملاء المحتملين بالتعلم الآلي",
-      "url": "https://aurynix-apex-demo.onrender.com",
+      "url": "https://apex.aurynix.dev",
+      "docs": "https://apex-api.aurynix.dev/docs",
       "repo": "Aurynix/aurynix-apex",
       "status": "live"
     }
