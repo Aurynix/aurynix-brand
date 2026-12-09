@@ -27,7 +27,7 @@
 ## Use it in a project
 
 ```bash
-npm i github:Aurynix/aurynix-brand#v2.0.0
+npm i github:Aurynix/aurynix-brand#v2.0.1
 ```
 
 ### Pick a naming style
@@ -191,4 +191,9 @@ There is no regular-size Arabic lockup yet (the designer sent only the small one
 
 ---
 
-© Aurynix. All rights reserved. The Aurynix name and logo are not licensed for use outside Aurynix projects.
+## Licence
+
+Two kinds of material, two sets of terms (full text in [`LICENSE`](LICENSE)):
+
+- **Code** (`css/`, `dist/`, `scripts/`, `tokens/`, `examples/`, `brand.json`): MIT. Reuse the code freely.
+- **Brand assets** (the Aurynix name and logos, and everything in `logo/`, `png/`, `favicon/` and `social/`): © Aurynix, all rights reserved. Not licensed for reuse outside Aurynix projects.
