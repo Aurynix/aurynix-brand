@@ -68,7 +68,7 @@ code, kbd, pre, samp {
 
 /* Keyboard focus only (never after a mouse click). */
 :focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--ring, var(--accent)); /* --ring: shadcn layer, where --accent is a soft background */
   outline-offset: 3px;
   border-radius: 6px;
 }

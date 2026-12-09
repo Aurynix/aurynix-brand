@@ -27,7 +27,7 @@
 ## Use it in a project
 
 ```bash
-npm i github:Aurynix/aurynix-brand#v2.0.2
+npm i github:Aurynix/aurynix-brand#v2.0.3
 ```
 
 ### Pick a naming style
@@ -50,6 +50,8 @@ The two can't be combined because shadcn uses `--muted`, `--accent` and `--borde
 @import "tailwindcss";
 @import "@aurynix/brand/tailwind.css";
 ```
+
+**In shadcn/ui apps:** `primary` is burgundy in light mode and pink in dark mode, so it is readable both as a button and as link text. `destructive` is a red-orange that only means delete or error (aurynix.dev names: `bg-danger`, `text-danger`). The base styles load in Tailwind's base layer, so a component's own focus ring, radius and font weight win. If the app has its own light/dark switcher, keep it and leave out `themeScript`.
 
 ### Dark mode
 

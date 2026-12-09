@@ -126,7 +126,9 @@ exports.tokens = {
       "fill": "#8b1c2c",
       "fill-hover": "#5e1019",
       "on-fill": "#fff7ee",
-      "on-fill-muted": "#f3d9c9"
+      "on-fill-muted": "#f3d9c9",
+      "danger": "#b8290a",
+      "on-danger": "#fff7ee"
     },
     "dark": {
       "bg": "#17120f",
@@ -148,7 +150,9 @@ exports.tokens = {
       "fill": "#8b1c2c",
       "fill-hover": "#a42536",
       "on-fill": "#fff7ee",
-      "on-fill-muted": "#f3d9c9"
+      "on-fill-muted": "#f3d9c9",
+      "danger": "#ff7a52",
+      "on-danger": "#17120f"
     }
   },
   "$tailwindComment": "Tailwind color name → theme token, exactly as aurynix.dev maps them (bg-sunk → sunk, text → ink, text-body → body; olive is also live).",
@@ -173,7 +177,9 @@ exports.tokens = {
     "fill": "fill",
     "fill-hover": "fill-hover",
     "on-fill": "on-fill",
-    "on-fill-muted": "on-fill-muted"
+    "on-fill-muted": "on-fill-muted",
+    "danger": "danger",
+    "on-danger": "on-danger"
   },
   "$shadcnComment": "Optional second naming layer for apps built on shadcn/ui. Each name points at a theme token above ({token}) or is a literal value. Generated into css/shadcn.css.",
   "shadcn": {
@@ -183,24 +189,24 @@ exports.tokens = {
     "card-foreground": "{text}",
     "popover": "{surface}",
     "popover-foreground": "{text}",
-    "primary": "{fill}",
-    "primary-foreground": "{on-fill}",
+    "primary": "{accent}",
+    "primary-foreground": "{on-accent}",
     "secondary": "{sand}",
     "secondary-foreground": "{text}",
     "muted": "{sand}",
     "muted-foreground": "{text-muted}",
     "accent": "{accent-soft}",
     "accent-foreground": "{accent}",
-    "destructive": "{fill}",
-    "destructive-foreground": "{on-fill}",
+    "destructive": "{danger}",
+    "destructive-foreground": "{on-danger}",
     "border": "{line}",
     "input": "{line-strong}",
     "ring": "{accent}",
     "sidebar": "{bg-sunk}",
     "sidebar-foreground": "{text}",
     "sidebar-border": "{line}",
-    "sidebar-primary": "{fill}",
-    "sidebar-primary-foreground": "{on-fill}",
+    "sidebar-primary": "{accent}",
+    "sidebar-primary-foreground": "{on-accent}",
     "sidebar-accent": "{accent-soft}",
     "sidebar-accent-foreground": "{accent}",
     "sidebar-ring": "{accent}"

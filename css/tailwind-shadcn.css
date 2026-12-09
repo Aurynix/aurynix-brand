@@ -11,7 +11,8 @@
  * In components.json set "cssVariables": true and leave the colour variables out of globals.css.
  */
 @import "./shadcn.css";
-@import "./base.css";
+/* In the base layer, so a component's own utilities (outline-none, rounded-full, font-medium…) win. */
+@import "./base.css" layer(base);
 
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *, .dark, .dark *));
 
@@ -75,6 +76,8 @@
   --color-fill-hover: var(--fill-hover);
   --color-on-fill: var(--on-fill);
   --color-on-fill-muted: var(--on-fill-muted);
+  --color-danger: var(--danger);
+  --color-on-danger: var(--on-danger);
 
   /* shadcn radius scale (base = field radius, 10px) */
   --radius-sm: calc(var(--radius) - 4px);

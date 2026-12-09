@@ -68,6 +68,8 @@ export declare const tokens: {
       "fill-hover": string;
       "on-fill": string;
       "on-fill-muted": string;
+      "danger": string;
+      "on-danger": string;
     };
     "dark": {
       "bg": string;
@@ -90,6 +92,8 @@ export declare const tokens: {
       "fill-hover": string;
       "on-fill": string;
       "on-fill-muted": string;
+      "danger": string;
+      "on-danger": string;
     };
   };
   "$tailwindComment": string;
@@ -115,6 +119,8 @@ export declare const tokens: {
     "fill-hover": string;
     "on-fill": string;
     "on-fill-muted": string;
+    "danger": string;
+    "on-danger": string;
   };
   "$shadcnComment": string;
   "shadcn": {

@@ -70,6 +70,8 @@
   --fill-hover: #5e1019;
   --on-fill: #fff7ee;
   --on-fill-muted: #f3d9c9;
+  --danger: #b8290a;
+  --on-danger: #fff7ee;
 }
 
 [data-theme="dark"],
@@ -97,4 +99,6 @@
   --fill-hover: #a42536;
   --on-fill: #fff7ee;
   --on-fill-muted: #f3d9c9;
+  --danger: #ff7a52;
+  --on-danger: #17120f;
 }

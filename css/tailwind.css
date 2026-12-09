@@ -48,6 +48,8 @@
   --color-fill-hover: var(--fill-hover);
   --color-on-fill: var(--on-fill);
   --color-on-fill-muted: var(--on-fill-muted);
+  --color-danger: var(--danger);
+  --color-on-danger: var(--on-danger);
 
   /* Brand palette (bg-burgundy-700, text-olive-700, …) */
   --color-burgundy-100: var(--aury-burgundy-100);
