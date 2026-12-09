@@ -162,7 +162,8 @@ write(
  * In components.json set "cssVariables": true and leave the colour variables out of globals.css.
  */
 @import "./shadcn.css";
-@import "./base.css";
+/* In the base layer, so a component's own utilities (outline-none, rounded-full, font-medium…) win. */
+@import "./base.css" layer(base);
 ${twUtilities}
 @theme inline {
   /* shadcn/ui colours */
@@ -252,6 +253,24 @@ const pairs = [
   ["text-muted", "surface"], ["accent", "bg"], ["accent", "surface"], ["accent", "accent-soft"],
   ["on-fill", "fill"], ["on-fill", "fill-hover"], ["on-fill-muted", "fill"], ["olive", "live-bg"], ["olive", "bg"],
 ];
+// shadcn layer: text/background pairs. A third value tints the background with the text colour
+// at that opacity, the way shadcn components do (bg-destructive/10, bg-primary/10).
+const shadcnPairs = [
+  ["foreground", "background"], ["card-foreground", "card"], ["popover-foreground", "popover"],
+  ["primary-foreground", "primary"], ["primary", "background"], ["primary", "card"],
+  ["primary", "background", 0.1], ["primary", "card", 0.1],
+  ["secondary-foreground", "secondary"], ["muted-foreground", "muted"], ["muted-foreground", "background"],
+  ["muted-foreground", "card"], ["accent-foreground", "accent"],
+  ["destructive-foreground", "destructive"], ["destructive", "background"], ["destructive", "card"],
+  ["destructive", "background", { light: 0.1, dark: 0.2 }], ["destructive", "card", { light: 0.1, dark: 0.2 }],
+  ["ring", "background"], ["ring", "card"],
+  ["sidebar-foreground", "sidebar"], ["sidebar-primary-foreground", "sidebar-primary"],
+  ["sidebar-accent-foreground", "sidebar-accent"], ["sidebar-ring", "sidebar"],
+];
+const tint = (fg, bg, a) => {
+  const [f, b] = [fg, bg].map((h) => h.match(/\w\w/g).map((x) => parseInt(x, 16)));
+  return "#" + f.map((v, i) => Math.round(v * a + b[i] * (1 - a)).toString(16).padStart(2, "0")).join("");
+};
 const lines = [];
 let fails = 0;
 for (const mode of ["light", "dark"]) {
@@ -261,7 +280,15 @@ for (const mode of ["light", "dark"]) {
     if (r < 4.5) fails++;
     lines.push(`${r >= 4.5 ? "AA  " : r >= 3 ? "AA-L" : "FAIL"} ${r.toFixed(2).padStart(5)}  ${mode.padEnd(5)} ${fg} on ${bg}`);
   }
+  const sh = resolve(mode);
+  for (const [fg, bg, a] of shadcnPairs) {
+    const alpha = typeof a === "object" ? a[mode] : a;
+    const r = ratio(sh[fg], alpha ? tint(sh[fg], sh[bg], alpha) : sh[bg]);
+    if (r < 4.5) fails++;
+    lines.push(`${r >= 4.5 ? "AA  " : r >= 3 ? "AA-L" : "FAIL"} ${r.toFixed(2).padStart(5)}  ${mode.padEnd(5)} shadcn: ${fg} on ${bg}${alpha ? ` + ${alpha * 100}% ${fg}` : ""}`);
+  }
 }
+if (fails) process.exitCode = 1;
 console.log(
   "Built css/{aurynix,tailwind,shadcn,tailwind-shadcn}.css and dist/index.{js,cjs,d.ts}\nContrast:\n  " +
     lines.join("\n  ") +
