@@ -208,11 +208,17 @@ write(
   "dist/index.cjs",
   `${gen}"use strict";\n${Object.entries(data).map(([k, v]) => `exports.${k} = ${JSON.stringify(v, null, 2)};`).join("\n\n")}\n`
 );
-const typeOf = (o) =>
-  JSON.stringify(o, null, 2)
-    .replace(/"([^"]+)": "[^"]*"/g, '"$1": string')
-    .replace(/"([^"]+)": \d+/g, '"$1": number')
-    .replace(/"([^"]+)": \[[\d,\s]*\]/g, '"$1": number[]');
+// TypeScript type of a JSON value, built from the value itself (not by editing JSON text,
+// which breaks on strings that contain quotes, like font stacks).
+const typeOf = (v, ind = "") => {
+  if (Array.isArray(v)) return v.length ? `${typeOf(v[0], ind)}[]` : "unknown[]";
+  if (v === null) return "null";
+  if (typeof v === "object") {
+    const next = ind + "  ";
+    return `{\n${Object.entries(v).map(([k, x]) => `${next}${JSON.stringify(k)}: ${typeOf(x, next)};`).join("\n")}\n${ind}}`;
+  }
+  return typeof v;
+};
 write(
   "dist/index.d.ts",
   `${gen}export interface AurynixProduct { slug: string; name: string; shortName: string; tagline: string; taglineAr: string; url: string; docs?: string; repo: string; status: "live" | "beta" | "soon"; }

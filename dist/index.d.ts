@@ -7,234 +7,234 @@ export declare const brand: {
   products: AurynixProduct[];
 };
 export declare const tokens: {
-  "$description": string,
+  "$description": string;
   "color": {
     "burgundy": {
-      "100": string,
-      "200": string,
-      "300": string,
-      "600": string,
-      "700": string,
-      "900": string
-    },
+      "100": string;
+      "200": string;
+      "300": string;
+      "600": string;
+      "700": string;
+      "900": string;
+    };
     "cream": {
-      "50": string,
-      "100": string,
-      "200": string,
-      "300": string,
-      "400": string
-    },
+      "50": string;
+      "100": string;
+      "200": string;
+      "300": string;
+      "400": string;
+    };
     "ink": {
-      "300": string,
-      "400": string,
-      "500": string,
-      "600": string,
-      "800": string,
-      "900": string,
-      "950": string
-    },
+      "300": string;
+      "400": string;
+      "500": string;
+      "600": string;
+      "800": string;
+      "900": string;
+      "950": string;
+    };
     "olive": {
-      "100": string,
-      "300": string,
-      "700": string,
-      "900": string
-    },
+      "100": string;
+      "300": string;
+      "700": string;
+      "900": string;
+    };
     "logo": {
-      "ink": string,
-      "ink-dark": string,
-      "red": string,
-      "red-dark": string
-    }
-  },
+      "ink": string;
+      "ink-dark": string;
+      "red": string;
+      "red-dark": string;
+    };
+  };
   "theme": {
     "light": {
-      "bg": string,
-      "bg-sunk": string,
-      "surface": string,
-      "sand": string,
-      "text": string,
-      "text-body": string,
-      "text-muted": string,
-      "text-faint": string,
-      "line": string,
-      "line-strong": string,
-      "accent": string,
-      "accent-strong": string,
-      "on-accent": string,
-      "accent-soft": string,
-      "olive": string,
-      "live-bg": string,
-      "fill": string,
-      "fill-hover": string,
-      "on-fill": string,
-      "on-fill-muted": string
-    },
+      "bg": string;
+      "bg-sunk": string;
+      "surface": string;
+      "sand": string;
+      "text": string;
+      "text-body": string;
+      "text-muted": string;
+      "text-faint": string;
+      "line": string;
+      "line-strong": string;
+      "accent": string;
+      "accent-strong": string;
+      "on-accent": string;
+      "accent-soft": string;
+      "olive": string;
+      "live-bg": string;
+      "fill": string;
+      "fill-hover": string;
+      "on-fill": string;
+      "on-fill-muted": string;
+    };
     "dark": {
-      "bg": string,
-      "bg-sunk": string,
-      "surface": string,
-      "sand": string,
-      "text": string,
-      "text-body": string,
-      "text-muted": string,
-      "text-faint": string,
-      "line": string,
-      "line-strong": string,
-      "accent": string,
-      "accent-strong": string,
-      "on-accent": string,
-      "accent-soft": string,
-      "olive": string,
-      "live-bg": string,
-      "fill": string,
-      "fill-hover": string,
-      "on-fill": string,
-      "on-fill-muted": string
-    }
-  },
-  "$tailwindComment": string,
+      "bg": string;
+      "bg-sunk": string;
+      "surface": string;
+      "sand": string;
+      "text": string;
+      "text-body": string;
+      "text-muted": string;
+      "text-faint": string;
+      "line": string;
+      "line-strong": string;
+      "accent": string;
+      "accent-strong": string;
+      "on-accent": string;
+      "accent-soft": string;
+      "olive": string;
+      "live-bg": string;
+      "fill": string;
+      "fill-hover": string;
+      "on-fill": string;
+      "on-fill-muted": string;
+    };
+  };
+  "$tailwindComment": string;
   "tailwind": {
-    "bg": string,
-    "sunk": string,
-    "surface": string,
-    "sand": string,
-    "ink": string,
-    "body": string,
-    "muted": string,
-    "faint": string,
-    "line": string,
-    "line-strong": string,
-    "accent": string,
-    "accent-strong": string,
-    "on-accent": string,
-    "accent-soft": string,
-    "olive": string,
-    "live": string,
-    "live-bg": string,
-    "fill": string,
-    "fill-hover": string,
-    "on-fill": string,
-    "on-fill-muted": string
-  },
-  "$shadcnComment": string,
+    "bg": string;
+    "sunk": string;
+    "surface": string;
+    "sand": string;
+    "ink": string;
+    "body": string;
+    "muted": string;
+    "faint": string;
+    "line": string;
+    "line-strong": string;
+    "accent": string;
+    "accent-strong": string;
+    "on-accent": string;
+    "accent-soft": string;
+    "olive": string;
+    "live": string;
+    "live-bg": string;
+    "fill": string;
+    "fill-hover": string;
+    "on-fill": string;
+    "on-fill-muted": string;
+  };
+  "$shadcnComment": string;
   "shadcn": {
-    "background": string,
-    "foreground": string,
-    "card": string,
-    "card-foreground": string,
-    "popover": string,
-    "popover-foreground": string,
-    "primary": string,
-    "primary-foreground": string,
-    "secondary": string,
-    "secondary-foreground": string,
-    "muted": string,
-    "muted-foreground": string,
-    "accent": string,
-    "accent-foreground": string,
-    "destructive": string,
-    "destructive-foreground": string,
-    "border": string,
-    "input": string,
-    "ring": string,
-    "sidebar": string,
-    "sidebar-foreground": string,
-    "sidebar-border": string,
-    "sidebar-primary": string,
-    "sidebar-primary-foreground": string,
-    "sidebar-accent": string,
-    "sidebar-accent-foreground": string,
-    "sidebar-ring": string
-  },
+    "background": string;
+    "foreground": string;
+    "card": string;
+    "card-foreground": string;
+    "popover": string;
+    "popover-foreground": string;
+    "primary": string;
+    "primary-foreground": string;
+    "secondary": string;
+    "secondary-foreground": string;
+    "muted": string;
+    "muted-foreground": string;
+    "accent": string;
+    "accent-foreground": string;
+    "destructive": string;
+    "destructive-foreground": string;
+    "border": string;
+    "input": string;
+    "ring": string;
+    "sidebar": string;
+    "sidebar-foreground": string;
+    "sidebar-border": string;
+    "sidebar-primary": string;
+    "sidebar-primary-foreground": string;
+    "sidebar-accent": string;
+    "sidebar-accent-foreground": string;
+    "sidebar-ring": string;
+  };
   "font": {
-    "$comment": string,
+    "$comment": string;
     "families": {
       "display": {
-        "family": string,
-        "variable": string,
-        "weights": number[],
-        "use": string
-      },
+        "family": string;
+        "variable": string;
+        "weights": number[];
+        "use": string;
+      };
       "sans": {
-        "family": string,
-        "variable": string,
-        "weights": number[],
-        "use": string
-      },
+        "family": string;
+        "variable": string;
+        "weights": number[];
+        "use": string;
+      };
       "mono": {
-        "family": string,
-        "variable": string,
-        "weights": number[],
-        "use": string
-      },
+        "family": string;
+        "variable": string;
+        "weights": number[];
+        "use": string;
+      };
       "ar-display": {
-        "family": string,
-        "variable": string,
-        "weights": number[],
-        "use": string
-      },
+        "family": string;
+        "variable": string;
+        "weights": number[];
+        "use": string;
+      };
       "ar-sans": {
-        "family": string,
-        "variable": string,
-        "weights": number[],
-        "use": string
-      }
-    },
+        "family": string;
+        "variable": string;
+        "weights": number[];
+        "use": string;
+      };
+    };
     "stack": {
-      "display": stringBricolage Grotesque\"), var(--font-reem, \"Reem Kufi\"), ui-sans-serif, system-ui, sans-serif",
-      "sans": stringInstrument Sans\"), var(--font-plex-ar, \"IBM Plex Sans Arabic\"), ui-sans-serif, system-ui, \"Segoe UI\", sans-serif",
-      "mono": stringJetBrains Mono\"), ui-monospace, \"SFMono-Regular\", Menlo, monospace",
-      "ar-display": stringReem Kufi\"), var(--font-bricolage, \"Bricolage Grotesque\"), ui-sans-serif, sans-serif"
-    },
-    "$stackComment": string
-  },
+      "display": string;
+      "sans": string;
+      "mono": string;
+      "ar-display": string;
+    };
+    "$stackComment": string;
+  };
   "type": {
     "display": {
-      "size": string,
-      "line-height": string,
-      "letter-spacing": string
-    },
+      "size": string;
+      "line-height": string;
+      "letter-spacing": string;
+    };
     "display-ar": {
-      "size": string,
-      "line-height": string
-    },
+      "size": string;
+      "line-height": string;
+    };
     "h2": {
-      "size": string,
-      "line-height": string,
-      "letter-spacing": string
-    },
+      "size": string;
+      "line-height": string;
+      "letter-spacing": string;
+    };
     "h3": {
-      "size": string,
-      "line-height": string,
-      "letter-spacing": string
-    },
+      "size": string;
+      "line-height": string;
+      "letter-spacing": string;
+    };
     "lead": {
-      "size": string,
-      "line-height": string
-    },
+      "size": string;
+      "line-height": string;
+    };
     "copy": {
-      "size": string,
-      "line-height": string
-    },
+      "size": string;
+      "line-height": string;
+    };
     "label": {
-      "size": string,
-      "line-height": string
-    }
-  },
+      "size": string;
+      "line-height": string;
+    };
+  };
   "radius": {
-    "field": string,
-    "card": string,
-    "panel": string,
-    "button": string
-  },
+    "field": string;
+    "card": string;
+    "panel": string;
+    "button": string;
+  };
   "layout": {
-    "container": string,
-    "scroll-padding-top": string
-  },
+    "container": string;
+    "scroll-padding-top": string;
+  };
   "meta": {
-    "theme-color-light": string,
-    "theme-color-dark": string
-  }
+    "theme-color-light": string;
+    "theme-color-dark": string;
+  };
 };
 export declare const logos: Record<"displayDark" | "displayLight" | "lockupArSmallDark" | "lockupArSmallLight" | "lockupDark" | "lockupLight" | "lockupSmallDark" | "lockupSmallLight" | "monogramAppIcon" | "monogramDark" | "monogramLight" | "wordmarkDark" | "wordmarkLight" | "wordmarkSmallDark" | "wordmarkSmallLight", string>;
 /** The monogram (light-background version) as an inline SVG string. */

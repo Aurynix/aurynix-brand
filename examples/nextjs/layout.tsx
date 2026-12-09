@@ -1,5 +1,5 @@
 // app/layout.tsx — Aurynix fonts, theme and metadata, the same setup as aurynix.dev.
-// 1) npm i github:Aurynix/aurynix-brand#v2.0.1
+// 1) npm i github:Aurynix/aurynix-brand#v2.0.2
 // 2) copy favicon/icon.svg → app/icon.svg, favicon/apple-touch-icon.png → app/apple-icon.png,
 //    favicon/favicon.ico → app/favicon.ico, social/og-en.png → app/opengraph-image.png,
 //    and the logo/ files you use → public/brand/

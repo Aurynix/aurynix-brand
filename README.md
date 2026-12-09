@@ -27,7 +27,7 @@
 ## Use it in a project
 
 ```bash
-npm i github:Aurynix/aurynix-brand#v2.0.1
+npm i github:Aurynix/aurynix-brand#v2.0.2
 ```
 
 ### Pick a naming style
